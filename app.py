@@ -7,7 +7,8 @@ app = Flask(__name__)
 def redirect_to_secured_url(channel_id):
     try:
         # Construct the API request URL
-        api_url = f"https://ticket.roya-tv.com/api/v5/fastchannel/{channel_id}?device_type=1"
+        #api_url = f"https://ticket.roya-tv.com/api/v5/fastchannel/{channel_id}?device_type=1"
+        api_url = f"https://backend.roya.tv/api/v01/playback/fastchannel/{channel_id}"
         
         # Make the GET request to the API
         response = requests.get(api_url)
